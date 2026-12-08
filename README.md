@@ -1,428 +1,589 @@
+
 <div align="center">
 
-# NEPTLIUM
+# NEPTLIUM LABS
 
-### Capital Operating Infrastructure for Modern Investors
+### Engineering Assurance · Security Research · Infrastructure Intelligence
 
-**Observe capital. Model positioning. Allocate deliberately. Monitor continuously.**
+**Integrity by design. Assurance through evidence.**
 
-[neptlium.com](https://neptlium.com) · [Access the Platform](https://app.neptlium.com)
+[Neptlium](https://neptlium.com) · [Engineering](https://github.com/neptliumtech) · [Platform](https://app.neptlium.com)
 
 </div>
 
 ---
 
-## The Neptlium Thesis
+## Institutional Mandate
 
-Capital is increasingly distributed across digital assets, private opportunities, infrastructure exposure, treasury reserves, and professionally managed strategies.
+Neptlium Labs is the engineering assurance and technical research function for the Neptlium ecosystem.
 
-The systems used to understand and govern that capital remain fragmented.
+Its mandate is to establish, evaluate and advance the engineering standards through which financial infrastructure, intelligent systems, digital-asset technologies and capital operating environments are developed, verified and governed.
 
-**Neptlium is building the operating environment that brings capital visibility, portfolio intelligence, digital-asset infrastructure, treasury coordination, and controlled allocation into one disciplined platform.**
+Our work is organized around a fundamental principle:
 
-Neptlium is designed around a simple question:
+> **Infrastructure earns trust through demonstrable correctness, controlled execution and independently verifiable evidence.**
 
-> **Where is capital positioned now, and what changes when it is reorganized?**
-
-It is not designed as a speculative trading terminal, consumer bank, crypto casino, or black-box investment bot.
+Neptlium Labs operates across architecture assurance, security engineering, infrastructure reliability, financial systems integrity, software quality and applied technology research.
 
 ---
 
-## The Capital Operating Model
+## Neptlium Engineering Ecosystem
+
+Neptlium separates product engineering, independent technical assurance and operational authorization into distinct responsibilities.
+
+```mermaid
+flowchart TB
+    N["NEPTLIUM<br/>Institutional Governance"]
+
+    N --> T["NEPTLIUM TECH<br/>Product & Infrastructure Engineering"]
+    N --> L["NEPTLIUM LABS<br/>Independent Engineering Assurance"]
+
+    T --> B["Architecture & Implementation"]
+    L --> V["Verification & Technical Acceptance"]
+
+    B --> V
+    V --> G{"Acceptance Gate"}
+
+    G -->|PASS| R["Authorized Release Review"]
+    G -->|FAIL| C["Corrective Engineering"]
+    G -->|BLOCKED| E["Evidence & Dependency Resolution"]
+
+    C --> B
+    E --> V
+
+    R --> P["Controlled Production Release"]
+    P --> M["Continuous Operational Assurance"]
+    M --> L
+```
+
+| Function | Institutional responsibility |
+|---|---|
+| **Neptlium** | Strategic direction, institutional governance and operational authorization |
+| **Neptlium Tech** | Product architecture, software engineering and infrastructure implementation |
+| **Neptlium Labs** | Independent verification, security assurance, technical acceptance and research |
+| **Authorized Release Authority** | Production change authorization and operational accountability |
+
+Technical acceptance does not independently authorize production deployment, financial execution or capability activation.
+
+---
+
+## Neptlium Engineering Assurance
+
+**NEA — Neptlium Engineering Assurance**
+
+NEA defines the proposed operating framework through which engineering changes are independently evaluated against established architectural, security, reliability and operational requirements.
+
+The framework is designed to ensure that engineering decisions remain:
+
+- Evidence-based
+- Architecturally consistent
+- Security-conscious
+- Operationally reproducible
+- Financially accountable
+- Explicitly authorized
+- Independently reviewable
+- Traceable to an immutable revision
+
+Successful compilation, passing continuous integration and implementation-agent reports are not substitutes for independent technical acceptance.
+
+---
+
+## Assurance Domains
+
+### 01 — Architecture & Systems Integrity
+
+Evaluation of system boundaries, service ownership, dependency structures, architectural consistency and long-term maintainability.
+
+- Distributed systems architecture
+- Domain and service boundaries
+- Application and infrastructure topology
+- API contracts and compatibility
+- Data ownership and authority
+- Architectural decision records
+- Dependency governance
+- Technical debt management
+
+### 02 — Security Engineering
+
+Verification of security controls across applications, infrastructure, identity systems and privileged operations.
+
+- Authentication and authorization
+- Identity and session security
+- Least-privilege access
+- Database security and isolation
+- Cryptographic boundaries
+- Secrets and credential governance
+- Supply-chain security
+- Vulnerability assessment
+- Threat modeling
+- Secure software development
+
+### 03 — Infrastructure Reliability
+
+Evaluation of the resilience, availability and recoverability of operational infrastructure.
+
+- Infrastructure as code
+- Continuous integration and delivery
+- Environment isolation
+- Deployment verification
+- Database migration safety
+- Observability and telemetry
+- Incident response
+- Disaster recovery
+- Service continuity
+- Operational readiness
+
+### 04 — Financial Systems Integrity
+
+Independent evaluation of the technical controls governing financial information and authorized financial operations.
+
+- Ledger integrity
+- Transaction lifecycle verification
+- Payment infrastructure
+- Provider integration boundaries
+- Webhook authenticity
+- Idempotency and concurrency
+- Reconciliation controls
+- Capital and balance representation
+- Membership entitlement authority
+- Financial event auditability
+
+External provider observations must not automatically become authoritative financial records.
+
+Financial state changes must remain subject to explicit authorization, validated ownership, deterministic processing and auditable reconciliation.
+
+### 05 — Product & Software Quality
+
+Evaluation of functional correctness and the integrity of user-facing and administrative systems.
+
+- Functional verification
+- Regression testing
+- Contract testing
+- Integration testing
+- End-to-end verification
+- Accessibility
+- Performance
+- Responsive experience
+- Design-system consistency
+- Error and recovery states
+
+### 06 — Release Assurance
+
+Independent evaluation of whether an engineering change satisfies its approved scope and technical acceptance requirements.
+
+- Exact-revision verification
+- Change-set inspection
+- Build and test provenance
+- Acceptance evidence
+- Migration readiness
+- Deployment compatibility
+- Rollback preparedness
+- Operational risk assessment
+- Release attestations
+
+### 07 — Applied Research & Intelligence
+
+Research into emerging technologies and engineering methods relevant to the Neptlium ecosystem.
+
+- Artificial intelligence infrastructure
+- Intelligent agent architectures
+- Financial technology
+- Blockchain infrastructure
+- Distributed computing
+- Data engineering
+- Cryptographic systems
+- Infrastructure automation
+- Capital intelligence
+- Secure execution environments
+
+Research findings are evaluated independently from production adoption decisions.
+
+---
+
+## Assurance Operating Model
 
 ```mermaid
 flowchart LR
-    A[Capital Sources] --> B[Observe]
-    B --> C[Consolidate]
-    C --> D[Model]
-    D --> E[Review]
-    E --> F[Allocate]
-    F --> G[Monitor]
-    G --> H[Report]
-    H --> B
-
-    A1[Digital Assets] --> A
-    A2[Treasury Capital] --> A
-    A3[Investment Positions] --> A
-    A4[Infrastructure Exposure] --> A
+    A["Intake"] --> B["Baseline"]
+    B --> C["Inspect"]
+    C --> D["Reproduce"]
+    D --> E["Challenge"]
+    E --> F["Evaluate"]
+    F --> G["Attest"]
+    G --> H["Release Review"]
+    H --> I["Observe"]
+    I --> A
 ```
 
-Neptlium separates capital intelligence from capital execution.
-
-Every movement should be:
-
-- Visible
-- Intentional
-- Reviewable
-- Permissioned
-- Traceable
-- Supported by real infrastructure
-
----
-
-## The Platform
-
-The authenticated Neptlium environment is organized around five primary operating destinations.
-
-| Platform area | Operating purpose |
+| Stage | Required outcome |
 |---|---|
-| **Overview** | Consolidated visibility across capital, portfolios, wallet positions, and pending activity |
-| **Portfolio** | Holdings, allocation, liquidity, concentration, performance, and portfolio health |
-| **Neptlium Wallet** | Crypto balances, deposits, withdrawals, funding references, and blockchain transaction monitoring |
-| **Treasury** | Liquidity, reserves, exposure, capital readiness, and treasury positioning |
-| **Allocation** | Observed positioning, allocation modeling, controlled allocation, and ongoing monitoring |
+| **Intake** | Approved scope, requirements and review assignment |
+| **Baseline** | Verified repository, base revision and exact head revision |
+| **Inspect** | Independent examination of implementation and architecture |
+| **Reproduce** | Reproducible build, test and infrastructure evidence |
+| **Challenge** | Negative controls, adversarial cases and failure scenarios |
+| **Evaluate** | Explicit assessment against acceptance requirements |
+| **Attest** | Traceable technical verdict and supporting evidence |
+| **Release Review** | Separate operational authorization |
+| **Observe** | Post-release verification and continuous assurance |
+
+---
+
+## Technical Acceptance Protocol
+
+Every formal assurance assignment must identify:
+
+- Canonical repository
+- Approved engineering scope
+- Base commit
+- Reviewed head commit
+- Relevant pull requests
+- Architecture and security requirements
+- Verification environment
+- Tests and acceptance criteria
+- Evidence artifacts
+- Unresolved findings
+- Residual operational risks
+- Technical acceptance verdict
+- Remaining authorization requirements
+
+### Acceptance States
+
+| State | Definition |
+|---|---|
+| **PASS** | All mandatory technical acceptance requirements are independently verified |
+| **FAIL** | Evidence establishes that one or more mandatory requirements are not satisfied |
+| **BLOCKED** | Missing access, evidence, dependencies or environmental readiness prevents a defensible verdict |
+
+A blocked review must never be represented as successful acceptance.
+
+A material change to the reviewed revision requires renewed verification of the affected acceptance requirements.
+
+---
+
+## Engineering Independence
 
 ```mermaid
 flowchart TB
-    N[Neptlium Capital Environment]
+    A["Implementation Authority"] --> B["Proposed Change"]
+    B --> C["Independent Review Context"]
+    C --> D["Reproduced Evidence"]
+    D --> E{"Technical Verdict"}
 
-    N --> O[Overview]
-    N --> P[Portfolio]
-    N --> W[Neptlium Wallet]
-    N --> T[Treasury]
-    N --> A[Allocation]
+    E -->|PASS| F["Technical Acceptance"]
+    E -->|FAIL| G["Request Changes"]
+    E -->|BLOCKED| H["Resolve Blockers"]
 
-    O --> O1[Consolidated Capital]
-    O --> O2[Operational Attention]
-    O --> O3[Recent Activity]
+    G --> A
+    H --> C
 
-    P --> P1[Holdings]
-    P --> P2[Performance]
-    P --> P3[Portfolio Health]
-
-    W --> W1[Crypto Balances]
-    W --> W2[Deposits and Withdrawals]
-    W --> W3[Blockchain Activity]
-
-    T --> T1[Liquidity]
-    T --> T2[Reserves]
-    T --> T3[Capital Readiness]
-
-    A --> A1[Observed Allocation]
-    A --> A2[Modeled Allocation]
-    A --> A3[Controlled Allocation]
+    F --> I["Separate Release Authorization"]
 ```
+
+Neptlium Labs maintains the following independence principles:
+
+- Implementers must not independently certify their own work.
+- Review conclusions must be supported by observable evidence.
+- Agent-generated reports must be corroborated against underlying artifacts.
+- Review environments must be appropriately isolated.
+- Reviewer permissions must follow least-privilege principles.
+- Technical approval must remain distinct from production authorization.
+- Material findings must not be suppressed to accelerate release.
+- Conflicts of interest must be disclosed.
+- Review limitations must be explicitly documented.
+
+Independent assurance is an operational discipline, not merely a separate account identity.
 
 ---
 
-## Allocation Intelligence
-
-Neptlium’s allocation system is designed around three distinct modes.
-
-### 01 — Observed Allocation
-
-A truthful representation of where capital is currently positioned.
-
-This includes:
-
-- Asset exposure
-- Portfolio weight
-- Available liquidity
-- Reserved capital
-- Concentration
-- Network and custody status
-- Pending capital activity
-
-### 02 — Modeled Allocation
-
-A controlled environment for understanding possible changes before capital is moved.
-
-Investors can evaluate:
-
-- Proposed allocation structures
-- Liquidity impact
-- Concentration changes
-- Capital requirements
-- Risk considerations
-- Expected operational consequences
-
-### 03 — Controlled Allocation
-
-An explicit, reviewable process for submitting an allocation after the investor understands the proposed position.
-
-```mermaid
-stateDiagram-v2
-    [*] --> Observed
-    Observed --> Modeled: Create scenario
-    Modeled --> Observed: Discard scenario
-    Modeled --> Review: Submit intention
-    Review --> Modeled: Revise
-    Review --> Controlled: Confirm allocation
-    Controlled --> Monitoring: Position recorded
-    Monitoring --> Observed: Refresh capital state
-```
-
-Neptlium must never silently reorganize capital or present modeled outcomes as guaranteed returns.
-
----
-
-## Infrastructure Universe
-
-Neptlium is being designed to organize capital across a broader infrastructure economy.
-
-```mermaid
-mindmap
-  root((Neptlium))
-    Digital Asset Infrastructure
-      Blockchain networks
-      Custody systems
-      Tokenized assets
-      Settlement rails
-    Artificial Intelligence Infrastructure
-      Compute
-      Data systems
-      Model infrastructure
-      Automation
-    Cloud Infrastructure
-      Data centers
-      Storage
-      Networking
-      Distributed systems
-    Energy Infrastructure
-      Power generation
-      Grid modernization
-      Storage
-      Digital energy systems
-    Financial Infrastructure
-      Payments
-      Settlement
-      Treasury systems
-      Capital coordination
-    Curated Strategies
-      Portfolio construction
-      Infrastructure exposure
-      Capital preservation
-      Long-term allocation
-```
-
-Availability must always depend on jurisdiction, investor eligibility, operational readiness, provider support, and applicable regulatory requirements.
-
----
-
-## System Architecture
+## Evidence & Attestation Architecture
 
 ```mermaid
 flowchart TB
-    subgraph Public["Public Platform"]
-        WEB[neptlium.com]
-    end
+    A["Engineering Change"] --> B["Immutable Revision"]
 
-    subgraph Protected["Protected Application"]
-        APP[app.neptlium.com]
-        AUTH[Identity and Access]
-        SHELL[Authenticated Application Shell]
-    end
+    B --> C["Source Inspection"]
+    B --> D["Build Verification"]
+    B --> E["Test Execution"]
+    B --> F["Security Assessment"]
+    B --> G["Architecture Assessment"]
 
-    subgraph Core["Capital Operating Core"]
-        OVERVIEW[Overview Service]
-        PORTFOLIO[Portfolio Service]
-        WALLET[Wallet Service]
-        TREASURY[Treasury Service]
-        ALLOCATION[Allocation Service]
-    end
+    C --> H["Evidence Record"]
+    D --> H
+    E --> H
+    F --> H
+    G --> H
 
-    subgraph Data["Governed Data Layer"]
-        DATABASE[(PostgreSQL)]
-        RLS[Row-Level Security]
-        AUDIT[Audit Events]
-        FILES[Secure Documents]
-    end
-
-    subgraph Providers["Controlled Provider Layer"]
-        CUSTODY[Custody Adapter]
-        BLOCKCHAIN[Blockchain Monitoring]
-        VALUATION[Valuation Data]
-        REPORTING[Reporting Services]
-    end
-
-    WEB --> APP
-    APP --> AUTH
-    AUTH --> SHELL
-
-    SHELL --> OVERVIEW
-    SHELL --> PORTFOLIO
-    SHELL --> WALLET
-    SHELL --> TREASURY
-    SHELL --> ALLOCATION
-
-    OVERVIEW --> DATABASE
-    PORTFOLIO --> DATABASE
-    WALLET --> DATABASE
-    TREASURY --> DATABASE
-    ALLOCATION --> DATABASE
-
-    DATABASE --> RLS
-    DATABASE --> AUDIT
-    DATABASE --> FILES
-
-    WALLET -. Capability gated .-> CUSTODY
-    WALLET -. Capability gated .-> BLOCKCHAIN
-    PORTFOLIO -. Provider adapter .-> VALUATION
-    OVERVIEW -. Provider adapter .-> REPORTING
+    H --> I["Independent Verdict"]
+    I --> J["Release Attestation"]
+    J --> K["Governed Evidence Archive"]
 ```
+
+Assurance evidence should be reproducible, attributable and appropriately retained.
+
+Evidence records may include:
+
+- Commit identifiers
+- Change-set references
+- Continuous integration results
+- Test execution records
+- Security findings
+- Artifact checksums
+- Build provenance
+- Migration verification
+- Deployment observations
+- Reviewer attestations
+- Authorization references
+
+Confidential evidence, customer information, credentials and sensitive infrastructure details must remain within appropriately protected environments.
 
 ---
 
-## Engineering Principles
+## Infrastructure Assurance
 
-### Truthful Financial Interfaces
+Neptlium Labs evaluates infrastructure through clearly separated trust boundaries.
 
-Neptlium does not fabricate balances, performance, transactions, wallet addresses, funding references, or investment availability.
+```mermaid
+flowchart TB
+    subgraph Engineering["Engineering Environment"]
+        SOURCE["Source Control"]
+        BUILD["Build & CI"]
+        TEST["Isolated Verification"]
+    end
 
-When infrastructure is unavailable, the interface must communicate that state clearly.
+    subgraph Assurance["Independent Assurance"]
+        REVIEW["Technical Review"]
+        SECURITY["Security Verification"]
+        EVIDENCE["Evidence & Attestation"]
+    end
 
-### Crypto-Only Funding Direction
+    subgraph Operations["Controlled Operations"]
+        DEV["Development"]
+        STAGE["Pre-Production"]
+        PROD["Production"]
+    end
 
-Customer wallet funding is designed around:
+    SOURCE --> BUILD
+    BUILD --> TEST
 
-```text
-Crypto asset → Blockchain network → Deposit address → Confirmation tracking
+    TEST --> REVIEW
+    REVIEW --> SECURITY
+    SECURITY --> EVIDENCE
+
+    EVIDENCE --> GATE{"Authorized Release Gate"}
+
+    GATE --> DEV
+    DEV --> STAGE
+    STAGE --> PROD
+
+    PROD --> OBS["Operational Telemetry"]
+    OBS --> REVIEW
 ```
 
-Fiat currency may be used as a reporting denomination, but it must not be misrepresented as a supported deposit method.
+Production systems must not be treated as unrestricted testing environments.
 
-### Provider-Gated Custody
+Database migrations, infrastructure changes, credential modifications and financial capability activation require explicit operational authorization.
 
-Deposit addresses, transaction monitoring, confirmations, and withdrawals must only become available after a real custody or blockchain provider has been securely integrated.
+---
 
-Permanent custody addresses must never be generated in browser code.
+## Financial Infrastructure Principles
+
+Neptlium Labs applies additional assurance requirements to systems that represent, coordinate or execute financial activity.
+
+### Authoritative Financial State
+
+Financial records must originate from validated, governed sources.
+
+Interfaces must never fabricate:
+
+- Balances
+- Transactions
+- Investment positions
+- Performance
+- Settlement confirmations
+- Deposit addresses
+- Financial entitlements
+
+### Provider Separation
+
+External infrastructure providers operate within explicitly defined capability boundaries.
+
+Provider integrations must support:
+
+- Authenticated event ingestion
+- Verified environment binding
+- Durable event storage
+- Deterministic processing
+- Replay protection
+- Idempotency
+- Reconciliation
+- Failure recovery
+- Auditable state transitions
 
 ### Controlled Execution
 
-Neptlium separates:
+Financial intelligence, modeling, authorization and execution must remain distinct.
 
-1. Capital observation  
-2. Allocation modeling  
-3. Investor review  
-4. Explicit confirmation  
-5. Controlled execution  
-6. Continuous monitoring  
+No system may silently move capital, grant financial privileges or activate restricted capabilities without the required authority.
 
-### Security by Default
+### Capability Governance
 
-The platform is engineered around:
-
-- Server-side authorization
-- Row-level database security
-- Least-privilege access
-- Protected administrative operations
-- Auditable capital events
-- Session security
-- Capability-gated financial operations
-- Strict separation of public and privileged credentials
-- No private keys or signing material in frontend code
+Financial and regulated capabilities must remain unavailable until their technical, operational, provider and applicable legal requirements have been satisfied.
 
 ---
 
-## Experience Architecture
+## Engineering Standards
 
-Neptlium is mobile-first without reducing desktop capability.
+The Neptlium Labs assurance framework draws upon established engineering and security practices.
+
+| Reference | Area of application |
+|---|---|
+| [Google Engineering Practices](https://google.github.io/eng-practices/) | Code review and engineering discipline |
+| [Google Site Reliability Engineering](https://sre.google/) | Reliability and operational excellence |
+| [NIST Secure Software Development Framework](https://csrc.nist.gov/projects/ssdf) | Secure development governance |
+| [OWASP](https://owasp.org/) | Application security verification |
+| [OpenSSF](https://openssf.org/) | Open-source and supply-chain security |
+| [SLSA](https://slsa.dev/) | Build integrity and software provenance |
+| [OpenTelemetry](https://opentelemetry.io/) | Observability and operational telemetry |
+| [CNCF](https://www.cncf.io/) | Cloud-native infrastructure practices |
+
+These references inform engineering requirements. Their inclusion does not imply certification, accreditation, affiliation or endorsement.
+
+---
+
+## Technology & Research Universe
 
 ```mermaid
-flowchart LR
-    M[Mobile Experience] --> C[Shared Capital Operating Core]
-    D[Desktop Experience] --> C
-    T[Tablet Experience] --> C
-
-    C --> R[Responsive Components]
-    C --> S[Consistent Financial States]
-    C --> A[Accessible Interactions]
-    C --> G[Governed Data]
+mindmap
+    root((Neptlium Labs))
+        Engineering Assurance
+            Architecture
+            Verification
+            Release Integrity
+        Security
+            Identity
+            Authorization
+            Supply Chain
+            Cryptography
+        Financial Infrastructure
+            Payments
+            Ledgers
+            Reconciliation
+            Provider Governance
+        Intelligent Systems
+            AI Infrastructure
+            Agent Architectures
+            Evaluation
+            Controlled Automation
+        Distributed Infrastructure
+            Cloud Systems
+            Blockchain
+            Data Engineering
+            Observability
+        Operational Intelligence
+            Reliability
+            Incident Response
+            Evidence
+            Governance
 ```
 
-Every critical experience must support:
+Technology is evaluated according to correctness, security, maintainability, operational suitability and institutional requirements.
 
-- Loading
-- Empty
-- Unavailable
-- Error
-- Pending
-- Success
-- Populated data
-- Mobile-safe financial values
-- Accessible keyboard and touch interaction
+Adoption is not driven solely by popularity, novelty or vendor positioning.
 
 ---
 
-## Technology Foundation
+## Engineering Governance
 
-The Neptlium platform is being developed with:
+Neptlium Labs promotes a controlled engineering lifecycle founded on:
 
-- **Next.js**
-- **React**
-- **TypeScript**
-- **Turborepo**
-- **pnpm**
-- **Supabase**
-- **PostgreSQL**
-- **Row-Level Security**
-- **Vercel**
-- **Modular provider adapters**
-- **Shared design and UI systems**
-
-Technology serves the operating model. It does not define the product.
+| Principle | Operating requirement |
+|---|---|
+| **Canonical Authority** | Establish an identifiable source of truth |
+| **Architectural Integrity** | Preserve explicit system boundaries |
+| **Least Privilege** | Restrict access to necessary capabilities |
+| **Reproducibility** | Support independently repeatable verification |
+| **Traceability** | Associate decisions with identifiable evidence |
+| **Change Control** | Govern consequential system modifications |
+| **Operational Safety** | Preserve service and financial integrity |
+| **Accountability** | Maintain explicit ownership and authorization |
+| **Continuous Assurance** | Reassess systems as conditions evolve |
 
 ---
 
-## Platform Boundaries
+## Repository & Information Governance
 
-Neptlium is not:
+This account represents the engineering assurance and research identity of Neptlium Labs.
 
-- A retail cryptocurrency exchange
-- A high-frequency trading terminal
-- A consumer banking interface
-- A social-investing network
-- A guaranteed-return platform
-- An autonomous system that secretly moves investor capital
+Repository responsibilities are organized around:
 
-Neptlium is being built as a disciplined capital operating environment where information, intent, infrastructure, and execution remain clearly separated.
+- Engineering governance
+- Architecture research
+- Independent verification
+- Security assessment
+- Infrastructure reliability
+- Technical evidence
+- Applied technology research
 
----
+Public repositories may contain institutional documentation, approved research and non-sensitive engineering materials.
 
-## Development Position
+Confidential review evidence, internal security findings, operational procedures and sensitive infrastructure information must remain within authorized private environments.
 
-```mermaid
-flowchart LR
-    A[Platform Foundation] --> B[Authenticated Experience]
-    B --> C[Data Integration]
-    C --> D[Provider Integration]
-    D --> E[Controlled Operations]
-    E --> F[Expanded Allocation Access]
-
-    style A fill:#0b2239,color:#ffffff
-    style B fill:#0b2239,color:#ffffff
-    style C fill:#14273d,color:#ffffff
-    style D fill:#14273d,color:#ffffff
-    style E fill:#14273d,color:#ffffff
-    style F fill:#14273d,color:#ffffff
-```
-
-Neptlium is under active development.
-
-Financial and custody capabilities must remain unavailable until the required backend, security, compliance, and provider infrastructure is operationally ready.
+Canonical product implementation is maintained separately under Neptlium's designated engineering organization.
 
 ---
 
-## Neptlium Labs
+## Canonical Engineering
 
-This GitHub account is the engineering home for Neptlium’s platform architecture, product systems, infrastructure research, and controlled development.
+| Resource | Responsibility |
+|---|---|
+| [Neptlium](https://neptlium.com) | Institutional and product information |
+| [Neptlium Tech](https://github.com/neptliumtech) | Product engineering organization |
+| [Neptlium Platform Repository](https://github.com/neptliumtech/neptlium) | Canonical platform implementation |
+| [Neptlium Labs](https://github.com/Neptliumlabs) | Engineering assurance and research identity |
 
-Our work focuses on one long-term objective:
+---
 
-> **Build the intelligent operating infrastructure through which modern investors can understand, organize, and allocate capital with greater discipline.**
+## Responsible Disclosure
+
+Security findings must be communicated through authorized private disclosure channels.
+
+Do not publish credentials, exploitable vulnerabilities, customer information, private operational evidence or sensitive infrastructure details in public issues or discussions.
+
+Security research must respect authorization boundaries, applicable law and responsible disclosure practices.
+
+---
+
+## Institutional Commitment
+
+Neptlium Labs is founded on the conviction that sophisticated infrastructure requires more than sophisticated implementation.
+
+It requires disciplined architecture, independently verifiable evidence, operational accountability and continuous technical scrutiny.
+
+Our objective is to establish the engineering assurance necessary for systems whose correctness, reliability and integrity carry consequential responsibilities.
 
 ---
 
 <div align="center">
 
-### Capital, made operational.
+## NEPTLIUM LABS
 
-[Explore Neptlium](https://neptlium.com) · [Access the Platform](https://app.neptlium.com)
+**Engineering integrity. Institutional reliability. Verifiable assurance.**
+
+<br />
+
+[Neptlium](https://neptlium.com) · [Neptlium Tech](https://github.com/neptliumtech) · [Neptlium Labs](https://github.com/Neptliumlabs)
 
 <br />
 
 <sub>
-Neptlium is under active development. Platform information does not constitute investment, legal, tax, or financial advice. Product availability may depend on jurisdiction, eligibility, verification, provider support, and applicable regulation.
+Engineering Assurance · Security Research · Infrastructure Intelligence
+</sub>
+
+<br /><br />
+
+<sub>
+This profile describes institutional engineering objectives and governance standards. Individual assurance capabilities remain subject to implementation, verification and authorization. It does not represent an external audit certification, regulatory approval or financial services authorization.
 </sub>
 
 <br /><br />
